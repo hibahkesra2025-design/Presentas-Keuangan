@@ -1,0 +1,6 @@
+{
+  "name": "NeracaStok",
+  "description": "Aplikasi manajemen stok, pemasukan dan pengeluaran barang yang terintegrasi dengan laporan keuangan otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
